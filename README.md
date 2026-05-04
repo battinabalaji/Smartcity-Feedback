@@ -63,7 +63,7 @@ Language       →  Python 3.11
 
 ### 1. Clone
 ```bash
-git clone https://github.com/BitByGopal/smart-city-feedback-nlp.git
+git clone  https://github.com/battinabalaji/smart-city-feedback-nlp.git
 cd smart-city-feedback-nlp
 ```
 
@@ -201,10 +201,10 @@ Citizen Feedback (Twitter / Reddit / CSV / Survey)
 ## 🎓 About
 
 **Project:** NLP with Deep Learning — University Project  
-**Student:** Golla Gopal Yadav  
-**University:** Lovely Professional University, B.Tech CSE AI & ML (2027)  
-**GitHub:** [@BitByGopal](https://github.com/BitByGopal)  
-**LinkedIn:** [golla-gopal](https://linkedin.com/in/golla-gopal)  
+**Student:** Balaji Battina  
+**University:** Lovely Professional University  
+**Degree:** B.Tech CSE (2027)  
+**GitHub:** [@battinabalaji](https://github.com/battinabalaji)
 
 ---
 
@@ -215,6 +215,6 @@ MIT — free to use for academic and personal projects.
 ---
 
 <div align="center">
-Built with ❤️ by <a href="https://github.com/BitByGopal">Golla Gopal</a><br>
+Built with ❤️ by <a href="https://github.com/battinabalaji">Balaji Battina</a><br>
 ⭐ Star this repo if it helped you!
 </div>
